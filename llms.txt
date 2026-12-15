@@ -1,0 +1,24 @@
+# Turbog
+
+> Turbog er en gratis, automatisk kørebog til iPhone på dansk. Appen registrerer ture med GPS (også via CarPlay), lader dig markere dem som erhverv eller privat, beregner skattefri kørselsgodtgørelse efter statens satser og laver et kørselsregnskab, der kan sendes til arbejdsgiveren som PDF eller Excel. Data gemmes på din iPhone og i din egen iCloud.
+
+- App Store: https://apps.apple.com/dk/app/id6831318578
+- Pris: gratis
+- Platform: iPhone (med CarPlay)
+- Målgruppe: lønmodtagere og selvstændige i Danmark, der kører erhverv i egen bil og skal have kørselsgodtgørelse (kørepenge)
+
+## Satser
+- 2027: 4,13 kr./km op til 20.000 km, 2,44 kr./km derover (fastsat af Skatterådet)
+- 2026: 3,94 kr./km op til 20.000 km, 2,28 kr./km derover
+
+## Guider
+- [Kørselsgodtgørelse 2027: nye satser og beregner](https://turbogapp.dk/korselsgodtgorelse-2027.html)
+- [Kørselsgodtgørelse 2026: satser og beregner](https://turbogapp.dk/korselsgodtgorelse-2026.html)
+- [Krav til kørebog og kørselsregnskab](https://turbogapp.dk/korebog-krav.html)
+- [Gratis kørebog-skabelon til Excel](https://turbogapp.dk/korebog-skabelon.html)
+- [Digital kørebog til iPhone](https://turbogapp.dk/digital-korebog.html)
+- [Befordringsfradrag eller kørselsgodtgørelse?](https://turbogapp.dk/befordringsfradrag-eller-korselsgodtgorelse.html)
+- [60-dages-reglen for kørselsgodtgørelse](https://turbogapp.dk/60-dages-reglen-korselsgodtgorelse.html)
+
+## Kontakt
+- Privatliv: https://turbogapp.dk/privacy.html

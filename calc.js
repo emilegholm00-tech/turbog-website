@@ -1,12 +1,15 @@
-// Beregner for skattefri kørselsgodtgørelse 2026. Satserne er de samme som i appen.
+// Beregner for skattefri kørselsgodtgørelse. Standard er 2026 (som i appen); en side kan sætte data-high/data-low for et andet år.
 (function () {
-  const RATE_HIGH = 3.94;
-  const RATE_LOW = 2.28;
+  const DEF_HIGH = 3.94;
+  const DEF_LOW = 2.28;
   const LIMIT = 20000;
   const kr = new Intl.NumberFormat("da-DK", { style: "currency", currency: "DKK", maximumFractionDigits: 0 });
   const num = new Intl.NumberFormat("da-DK", { maximumFractionDigits: 0 });
 
   document.querySelectorAll("[data-calc]").forEach(function (root) {
+    const RATE_HIGH = Number(root.dataset.high) || DEF_HIGH;
+    const RATE_LOW = Number(root.dataset.low) || DEF_LOW;
+    const dk = (n) => n.toFixed(2).replace(".", ",");
     const input = root.querySelector("input[type=number]");
     const slider = root.querySelector("input[type=range]");
     const out = (name) => root.querySelector("[data-out=" + name + "]");
@@ -21,8 +24,8 @@
       out("year").textContent = kr.format(year);
       out("yearkm").textContent = num.format(yearKm) + " km";
       out("note").textContent = yearKm > LIMIT
-        ? "Over 20.000 km om året gælder den lave sats på 2,28 kr./km for resten af året."
-        : "Hele året til den høje sats på 3,94 kr./km.";
+        ? "Over 20.000 km om året gælder den lave sats på " + dk(RATE_LOW) + " kr./km for resten af året."
+        : "Hele året til den høje sats på " + dk(RATE_HIGH) + " kr./km.";
     }
 
     input.addEventListener("input", () => update(input));
